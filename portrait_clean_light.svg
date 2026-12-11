@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="570" viewBox="0 0 1100 570" role="img" aria-labelledby="title desc">
+<title id="title">Charith Fonseka — terminal profile card</title>
+<desc id="desc">ASCII portrait made from the public GitHub profile photo beside a summary of Charith Fonsekas projects.</desc>
+<rect width="1100" height="570" rx="14" fill="#ffffff"/>
+<rect x="1" y="1" width="1098" height="568" rx="13" fill="none" stroke="#d0d7de"/>
+<circle cx="29" cy="29" r="6" fill="#ff5f57"/><circle cx="49" cy="29" r="6" fill="#febc2e"/><circle cx="69" cy="29" r="6" fill="#28c840"/>
+<text x="90" y="34" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="14">charith@github: ~</text>
+<path d="M20 53H1080M405 70V545" stroke="#d0d7de"/>
+<text x="29" y="80" fill="#0969da" font-family="Consolas, Menlo, monospace" font-size="13">~/avatar.txt</text>
+<text x="40" y="100" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">                                                </text>
+<text x="40" y="111.6" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">                                                </text>
+<text x="40" y="123.2" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">                 ***#*  #%%                     </text>
+<text x="40" y="134.8" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">               ##**###***#%%  #                 </text>
+<text x="40" y="146.4" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">             %%@@%%###%#%#**##**##              </text>
+<text x="40" y="158" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">           ##%%%%%%###%%%@@#+**#####            </text>
+<text x="40" y="169.6" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">         ##%@%######@@##%@@@@%##*#%%%#          </text>
+<text x="40" y="181.2" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">       %#@@@%#%%%@%%@@@@@@@@@@@@%#%%%%#         </text>
+<text x="40" y="192.8" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">      %%%%%@#%%%%%@@@@@@@@@@@@@@@##%%%#         </text>
+<text x="40" y="204.4" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">     ##%##%##%%%%@@@@@@@@@@@@@@@@%%#%%###       </text>
+<text x="40" y="216" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">    ##%%%@%%%%%%@@@@@@@@@@@@@@@@@@@#%%#*##      </text>
+<text x="40" y="227.6" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">    %%%%%%@@@%%%%%@@@@@@@@@@%%@@@@@%%@%###      </text>
+<text x="40" y="239.2" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">    %%@@%#%@@@%%#**##%@@@@@%#*%@@@@%%%%%##      </text>
+<text x="40" y="250.8" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">   #%%%@@%@@@@@%##**+#%@@@%#*+*####%@@%%%*      </text>
+<text x="40" y="262.4" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">    #%%@%%%#%@@@@%*+*%@@@@#+====--=+%@@%@#      </text>
+<text x="40" y="274" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">    %#%@#++===+++====+*##*=--------==*@@@#      </text>
+<text x="40" y="285.6" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">     @@@%+=====++======+==++##%%#*++==#@@%      </text>
+<text x="40" y="297.2" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">     @@@*==+*##%@@@%*+++++#@@@#*++*+=-*@%       </text>
+<text x="40" y="308.8" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">      @@#==**+***%@@@#++=*%%%###**#*+-+%%       </text>
+<text x="40" y="320.4" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">       @#==*##*%%**%##+--+*##+#%*+#*=-+#+=*#    </text>
+<text x="40" y="332" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">       %%==+****#***+++--=+++*****=--==++=+#    </text>
+<text x="40" y="343.6" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">    #*=+*=-=-=+++++==+=--===---=-----==*#+=+    </text>
+<text x="40" y="355.2" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">    *+=#*==--------===------==--------==+*++    </text>
+<text x="40" y="366.8" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">    ++*#+==-----==++===---=+=+*+=+==+==+=+++    </text>
+<text x="40" y="378.4" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">     +++=+=====++**+*%#***##+=*##***+++====     </text>
+<text x="40" y="390" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">      ==+++++++*##*++*###%*++++#%#*++*++==      </text>
+<text x="40" y="401.6" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">       ===*+*+**%%#*+++**++++*%%%#****          </text>
+<text x="40" y="413.2" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">           ****+#%%*---:-:---=#*#*+***          </text>
+<text x="40" y="424.8" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">            +*****=+++======+==+*****#          </text>
+<text x="40" y="436.4" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">            *****++=++******+==++++**           </text>
+<text x="40" y="448" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">             #**+++=++++++++===+++*#*           </text>
+<text x="40" y="459.6" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">             +##*+++==========++*##*=           </text>
+<text x="40" y="471.2" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">              +*##***********###%%*==           </text>
+<text x="40" y="482.8" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">              =+*##%%%%%%%%%@@@%#*+==           </text>
+<text x="40" y="494.4" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">              =+++**#%%@@@@@%#*++++==           </text>
+<text x="40" y="506" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">              =+++++++*#####*+++++===           </text>
+<text x="40" y="517.6" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">              ==++++++******+++++=====          </text>
+<text x="40" y="529.2" xml:space="preserve" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="0.3">             ==++++++++*****++++=======         </text>
+<text x="440" y="100" fill="#0969da" font-family="Consolas, Menlo, monospace" font-size="24" font-weight="bold">Charith Fonseka</text>
+<text x="440" y="130" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="16">@CharithFonseka</text>
+<path d="M440 153H1060" stroke="#d0d7de"/>
+<text x="440" y="188" fill="#9a6700" font-family="Consolas, Menlo, monospace" font-size="16">$ whoami</text>
+<text x="440" y="218" fill="#24292f" font-family="Consolas, Menlo, monospace" font-size="15">Building web apps, tools, and games.</text>
+<text x="440" y="263" fill="#9a6700" font-family="Consolas, Menlo, monospace" font-size="16">$ ls ~/projects</text>
+<text x="440" y="293" fill="#24292f" font-family="Consolas, Menlo, monospace" font-size="15">Task Management System</text>
+<text x="440" y="319" fill="#24292f" font-family="Consolas, Menlo, monospace" font-size="15">Library Management System</text>
+<text x="440" y="345" fill="#24292f" font-family="Consolas, Menlo, monospace" font-size="15">Road Runner</text>
+<text x="440" y="390" fill="#9a6700" font-family="Consolas, Menlo, monospace" font-size="16">$ cat interests.txt</text>
+<text x="440" y="420" fill="#24292f" font-family="Consolas, Menlo, monospace" font-size="15">Dart · JavaScript · TypeScript · C++</text>
+<path d="M440 455H1060" stroke="#d0d7de"/>
+<text x="440" y="492" fill="#1a7f37" font-family="Consolas, Menlo, monospace" font-size="15">github.com/CharithFonseka</text>
+<text x="440" y="524" fill="#57606a" font-family="Consolas, Menlo, monospace" font-size="14">Explore my projects below ↓</text>
+</svg>
