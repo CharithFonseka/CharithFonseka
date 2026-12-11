@@ -38,3 +38,11 @@
 <p align="center">
   <img src="https://github-contributor-stats.vercel.app/api?username=charithfonseka&amp;limit=5&amp;theme=dark&amp;combine_all_yearly_contributions=true" alt="Repositories Charith Fonseka has contributed to">
 </p>
+
+### Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharithFonseka/CharithFonseka/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CharithFonseka/CharithFonseka/output/github-snake.svg">
+  <img alt="Animated snake moving across Charith's GitHub contributions" src="https://raw.githubusercontent.com/CharithFonseka/CharithFonseka/output/github-snake.svg" width="100%">
+</picture>
