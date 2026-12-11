@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
-  <img alt="Terminal-style profile card with an ASCII portrait of Charith Fonseka" src="dark_mode.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharithFonseka/CharithFonseka/653c336/dark_mode.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CharithFonseka/CharithFonseka/653c336/light_mode.svg">
+  <img alt="Terminal-style profile card with an ASCII portrait of Charith Fonseka" src="https://raw.githubusercontent.com/CharithFonseka/CharithFonseka/653c336/dark_mode.svg" width="100%">
 </picture>
 
 ### Hi, I'm Charith 👋
