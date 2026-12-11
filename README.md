@@ -1,8 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CharithFonseka/CharithFonseka/653c336/dark_mode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CharithFonseka/CharithFonseka/653c336/light_mode.svg">
-  <img alt="Terminal-style profile card with an ASCII portrait of Charith Fonseka" src="https://raw.githubusercontent.com/CharithFonseka/CharithFonseka/653c336/dark_mode.svg" width="100%">
-</picture>
+<p align="center">
+  <img src="charith-cutout.png" alt="Charith Fonseka" width="350">
+</p>
 
 ### Hi, I'm Charith 👋
 
