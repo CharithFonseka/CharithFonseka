@@ -1,6 +1,8 @@
-<p align="center">
-  <img src="charith-cutout.png" alt="Charith Fonseka" width="350">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="portrait_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="portrait_light.svg">
+  <img alt="Terminal-style ASCII portrait of Charith Fonseka" src="portrait_dark.svg" width="100%">
+</picture>
 
 ### Hi, I'm Charith 👋
 
